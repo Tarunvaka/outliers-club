@@ -1,0 +1,5 @@
+numpy
+scipy
+librosa
+soundfile
+sounddevice   # only for `python shazam.py listen` (record from your mic)

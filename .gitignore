@@ -1,0 +1,7 @@
+*.mp3
+*.wav
+*.db
+__pycache__/
+.DS_Store
+*/clips/
+*/noise/

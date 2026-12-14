@@ -1,0 +1,302 @@
+[
+ {
+  "id": "51",
+  "title": "Sports Highlights",
+  "artist": "Ahjay Stelino",
+  "genre": "rock"
+ },
+ {
+  "id": "288",
+  "title": "One More Dance",
+  "artist": "Arulo",
+  "genre": "pop"
+ },
+ {
+  "id": "738",
+  "title": "Hip Hop 02",
+  "artist": "Lily J",
+  "genre": "hip-hop"
+ },
+ {
+  "id": "493",
+  "title": "Beautiful Dream",
+  "artist": "Diego Nava",
+  "genre": "jazz"
+ },
+ {
+  "id": "175",
+  "title": "Digital Clouds",
+  "artist": "Alejandro Maga\u00f1a (A. M.)",
+  "genre": "electronic"
+ },
+ {
+  "id": "872",
+  "title": "Gimme that Groove!",
+  "artist": "Michael Ramir C.",
+  "genre": "funk"
+ },
+ {
+  "id": "1063",
+  "title": "Fun at the Farm",
+  "artist": "Michael Ramir C.",
+  "genre": "country"
+ },
+ {
+  "id": "601",
+  "title": "Skyline",
+  "artist": "Eugenio Mininni",
+  "genre": "classical"
+ },
+ {
+  "id": "814",
+  "title": "My Last Mojito",
+  "artist": "Michael Ramir C.",
+  "genre": "reggae"
+ },
+ {
+  "id": "1091",
+  "title": "Carry On",
+  "artist": "Michael Ramir C.",
+  "genre": "rock"
+ },
+ {
+  "id": "5",
+  "title": "Feeling Happy",
+  "artist": "Ahjay Stelino",
+  "genre": "pop"
+ },
+ {
+  "id": "282",
+  "title": "Sweet September",
+  "artist": "Arulo",
+  "genre": "hip-hop"
+ },
+ {
+  "id": "39",
+  "title": "Latin Lovers",
+  "artist": "Ahjay Stelino",
+  "genre": "jazz"
+ },
+ {
+  "id": "729",
+  "title": "Pop Track 03",
+  "artist": "Lily J",
+  "genre": "electronic"
+ },
+ {
+  "id": "989",
+  "title": "Dirty Thinkin'",
+  "artist": "Michael Ramir C.",
+  "genre": "funk"
+ },
+ {
+  "id": "617",
+  "title": "Wind Leaves",
+  "artist": "Eugenio Mininni",
+  "genre": "country"
+ },
+ {
+  "id": "599",
+  "title": "Possible Dreams",
+  "artist": "Eugenio Mininni",
+  "genre": "classical"
+ },
+ {
+  "id": "241",
+  "title": "Jamaican",
+  "artist": "Arulo",
+  "genre": "reggae"
+ },
+ {
+  "id": "1068",
+  "title": "K.O.",
+  "artist": "Michael Ramir C.",
+  "genre": "rock"
+ },
+ {
+  "id": "801",
+  "title": "Happy Home",
+  "artist": "Michael Ramir C.",
+  "genre": "pop"
+ },
+ {
+  "id": "400",
+  "title": "C.B.P.D",
+  "artist": "Arulo",
+  "genre": "hip-hop"
+ },
+ {
+  "id": "644",
+  "title": "Upbeat Jazz",
+  "artist": "Francisco Alvear",
+  "genre": "jazz"
+ },
+ {
+  "id": "440",
+  "title": "Infinity",
+  "artist": "Arulo",
+  "genre": "electronic"
+ },
+ {
+  "id": "1140",
+  "title": "Funkee Monkeee",
+  "artist": "Michael Ramir C.",
+  "genre": "funk"
+ },
+ {
+  "id": "859",
+  "title": "Under the Sun",
+  "artist": "Michael Ramir C.",
+  "genre": "country"
+ },
+ {
+  "id": "510",
+  "title": "Holiday / Seasonal 3",
+  "artist": "Diego Nava",
+  "genre": "classical"
+ },
+ {
+  "id": "52",
+  "title": "The Long Road",
+  "artist": "Ahjay Stelino",
+  "genre": "rock"
+ },
+ {
+  "id": "250",
+  "title": "Island Beat",
+  "artist": "Arulo",
+  "genre": "pop"
+ },
+ {
+  "id": "281",
+  "title": "Complicated",
+  "artist": "Arulo",
+  "genre": "hip-hop"
+ },
+ {
+  "id": "528",
+  "title": "You Got Jazz",
+  "artist": "Diego Nava",
+  "genre": "jazz"
+ },
+ {
+  "id": "126",
+  "title": "Trap Electro Vibes",
+  "artist": "Alejandro Maga\u00f1a (A. M.)",
+  "genre": "electronic"
+ },
+ {
+  "id": "911",
+  "title": "Let's All Dance This Christmas",
+  "artist": "Michael Ramir C.",
+  "genre": "funk"
+ },
+ {
+  "id": "23",
+  "title": "Relaxing Country",
+  "artist": "Ahjay Stelino",
+  "genre": "country"
+ },
+ {
+  "id": "506",
+  "title": "Little Bells",
+  "artist": "Diego Nava",
+  "genre": "classical"
+ },
+ {
+  "id": "78",
+  "title": "Sports Rock",
+  "artist": "Ahjay Stelino",
+  "genre": "rock"
+ },
+ {
+  "id": "158",
+  "title": "Happy Times",
+  "artist": "Alejandro Maga\u00f1a (A. M.)",
+  "genre": "pop"
+ },
+ {
+  "id": "369",
+  "title": "Need for speed",
+  "artist": "Arulo",
+  "genre": "hip-hop"
+ },
+ {
+  "id": "502",
+  "title": "Winter Wind",
+  "artist": "Diego Nava",
+  "genre": "jazz"
+ },
+ {
+  "id": "464",
+  "title": "Sci-Fi Score",
+  "artist": "Arulo",
+  "genre": "electronic"
+ },
+ {
+  "id": "1141",
+  "title": "Funky Triplets",
+  "artist": "Michael Ramir C.",
+  "genre": "funk"
+ },
+ {
+  "id": "1028",
+  "title": "Fifth of February",
+  "artist": "Michael Ramir C.",
+  "genre": "country"
+ },
+ {
+  "id": "577",
+  "title": "Cristales",
+  "artist": "Eugenio Mininni",
+  "genre": "classical"
+ },
+ {
+  "id": "817",
+  "title": "The Duel",
+  "artist": "Michael Ramir C.",
+  "genre": "rock"
+ },
+ {
+  "id": "1147",
+  "title": "Midnight Funk",
+  "artist": "Michael Ramir C.",
+  "genre": "pop"
+ },
+ {
+  "id": "262",
+  "title": "Praise the Lord",
+  "artist": "Arulo",
+  "genre": "hip-hop"
+ },
+ {
+  "id": "24",
+  "title": "Smooth Like Jazz",
+  "artist": "Ahjay Stelino",
+  "genre": "jazz"
+ },
+ {
+  "id": "102",
+  "title": "Stylz",
+  "artist": "Ahjay Stelino",
+  "genre": "electronic"
+ },
+ {
+  "id": "1077",
+  "title": "Sounds Good",
+  "artist": "Michael Ramir C.",
+  "genre": "funk"
+ },
+ {
+  "id": "805",
+  "title": "I Will Marry That Cowgirl",
+  "artist": "Michael Ramir C.",
+  "genre": "country"
+ },
+ {
+  "id": "182",
+  "title": "Love Serenade",
+  "artist": "Andrew Ev",
+  "genre": "classical"
+ }
+]

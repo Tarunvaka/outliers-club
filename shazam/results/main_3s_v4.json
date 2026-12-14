@@ -1,0 +1,510 @@
+{
+ "version": "v4",
+ "tag": "main_3s",
+ "score": 39,
+ "total": 50,
+ "build_s": 19.83,
+ "avg_query_s": 0.018,
+ "rows": [
+  {
+   "id": "51",
+   "title": "Sports Highlights",
+   "guess": "51",
+   "ok": true,
+   "info": {
+    "votes": 57,
+    "margin": 6.333333333333333
+   }
+  },
+  {
+   "id": "288",
+   "title": "One More Dance",
+   "guess": "288",
+   "ok": true,
+   "info": {
+    "votes": 45,
+    "margin": 4.5
+   }
+  },
+  {
+   "id": "738",
+   "title": "Hip Hop 02",
+   "guess": "738",
+   "ok": true,
+   "info": {
+    "votes": 22,
+    "margin": 2.75
+   }
+  },
+  {
+   "id": "493",
+   "title": "Beautiful Dream",
+   "guess": "24",
+   "ok": false,
+   "info": {
+    "votes": 9,
+    "margin": 1.2857142857142858
+   }
+  },
+  {
+   "id": "175",
+   "title": "Digital Clouds",
+   "guess": "175",
+   "ok": true,
+   "info": {
+    "votes": 13,
+    "margin": 1.625
+   }
+  },
+  {
+   "id": "872",
+   "title": "Gimme that Groove!",
+   "guess": "872",
+   "ok": true,
+   "info": {
+    "votes": 36,
+    "margin": 4.5
+   }
+  },
+  {
+   "id": "1063",
+   "title": "Fun at the Farm",
+   "guess": "1063",
+   "ok": true,
+   "info": {
+    "votes": 127,
+    "margin": 12.7
+   }
+  },
+  {
+   "id": "601",
+   "title": "Skyline",
+   "guess": "601",
+   "ok": true,
+   "info": {
+    "votes": 85,
+    "margin": 4.0476190476190474
+   }
+  },
+  {
+   "id": "814",
+   "title": "My Last Mojito",
+   "guess": "814",
+   "ok": true,
+   "info": {
+    "votes": 37,
+    "margin": 3.0833333333333335
+   }
+  },
+  {
+   "id": "1091",
+   "title": "Carry On",
+   "guess": "1091",
+   "ok": true,
+   "info": {
+    "votes": 249,
+    "margin": 20.75
+   }
+  },
+  {
+   "id": "5",
+   "title": "Feeling Happy",
+   "guess": "5",
+   "ok": true,
+   "info": {
+    "votes": 13,
+    "margin": 1.4444444444444444
+   }
+  },
+  {
+   "id": "282",
+   "title": "Sweet September",
+   "guess": "282",
+   "ok": true,
+   "info": {
+    "votes": 14,
+    "margin": 1.2727272727272727
+   }
+  },
+  {
+   "id": "39",
+   "title": "Latin Lovers",
+   "guess": "644",
+   "ok": false,
+   "info": {
+    "votes": 11,
+    "margin": 1.1
+   }
+  },
+  {
+   "id": "729",
+   "title": "Pop Track 03",
+   "guess": "729",
+   "ok": true,
+   "info": {
+    "votes": 12,
+    "margin": 1.3333333333333333
+   }
+  },
+  {
+   "id": "989",
+   "title": "Dirty Thinkin'",
+   "guess": "989",
+   "ok": true,
+   "info": {
+    "votes": 102,
+    "margin": 10.2
+   }
+  },
+  {
+   "id": "617",
+   "title": "Wind Leaves",
+   "guess": "617",
+   "ok": true,
+   "info": {
+    "votes": 54,
+    "margin": 3.857142857142857
+   }
+  },
+  {
+   "id": "599",
+   "title": "Possible Dreams",
+   "guess": "599",
+   "ok": true,
+   "info": {
+    "votes": 51,
+    "margin": 3.923076923076923
+   }
+  },
+  {
+   "id": "241",
+   "title": "Jamaican",
+   "guess": "241",
+   "ok": true,
+   "info": {
+    "votes": 58,
+    "margin": 6.444444444444445
+   }
+  },
+  {
+   "id": "1068",
+   "title": "K.O.",
+   "guess": "1068",
+   "ok": true,
+   "info": {
+    "votes": 74,
+    "margin": 6.7272727272727275
+   }
+  },
+  {
+   "id": "801",
+   "title": "Happy Home",
+   "guess": "801",
+   "ok": true,
+   "info": {
+    "votes": 17,
+    "margin": 1.5454545454545454
+   }
+  },
+  {
+   "id": "400",
+   "title": "C.B.P.D",
+   "guess": "400",
+   "ok": true,
+   "info": {
+    "votes": 14,
+    "margin": 1.0
+   }
+  },
+  {
+   "id": "644",
+   "title": "Upbeat Jazz",
+   "guess": "51",
+   "ok": false,
+   "info": {
+    "votes": 9,
+    "margin": 1.125
+   }
+  },
+  {
+   "id": "440",
+   "title": "Infinity",
+   "guess": "440",
+   "ok": true,
+   "info": {
+    "votes": 25,
+    "margin": 2.0833333333333335
+   }
+  },
+  {
+   "id": "1140",
+   "title": "Funkee Monkeee",
+   "guess": "1140",
+   "ok": true,
+   "info": {
+    "votes": 118,
+    "margin": 8.428571428571429
+   }
+  },
+  {
+   "id": "859",
+   "title": "Under the Sun",
+   "guess": "859",
+   "ok": true,
+   "info": {
+    "votes": 153,
+    "margin": 11.76923076923077
+   }
+  },
+  {
+   "id": "510",
+   "title": "Holiday / Seasonal 3",
+   "guess": "510",
+   "ok": true,
+   "info": {
+    "votes": 68,
+    "margin": 7.555555555555555
+   }
+  },
+  {
+   "id": "52",
+   "title": "The Long Road",
+   "guess": "52",
+   "ok": true,
+   "info": {
+    "votes": 232,
+    "margin": 23.2
+   }
+  },
+  {
+   "id": "250",
+   "title": "Island Beat",
+   "guess": "601",
+   "ok": false,
+   "info": {
+    "votes": 12,
+    "margin": 1.0909090909090908
+   }
+  },
+  {
+   "id": "281",
+   "title": "Complicated",
+   "guess": "859",
+   "ok": false,
+   "info": {
+    "votes": 11,
+    "margin": 1.2222222222222223
+   }
+  },
+  {
+   "id": "528",
+   "title": "You Got Jazz",
+   "guess": "175",
+   "ok": false,
+   "info": {
+    "votes": 9,
+    "margin": 1.0
+   }
+  },
+  {
+   "id": "126",
+   "title": "Trap Electro Vibes",
+   "guess": "126",
+   "ok": true,
+   "info": {
+    "votes": 157,
+    "margin": 13.083333333333334
+   }
+  },
+  {
+   "id": "911",
+   "title": "Let's All Dance This Christmas",
+   "guess": "241",
+   "ok": false,
+   "info": {
+    "votes": 9,
+    "margin": 1.0
+   }
+  },
+  {
+   "id": "23",
+   "title": "Relaxing Country",
+   "guess": "577",
+   "ok": false,
+   "info": {
+    "votes": 13,
+    "margin": 1.1818181818181819
+   }
+  },
+  {
+   "id": "506",
+   "title": "Little Bells",
+   "guess": "506",
+   "ok": true,
+   "info": {
+    "votes": 22,
+    "margin": 2.2
+   }
+  },
+  {
+   "id": "78",
+   "title": "Sports Rock",
+   "guess": "78",
+   "ok": true,
+   "info": {
+    "votes": 108,
+    "margin": 12.0
+   }
+  },
+  {
+   "id": "158",
+   "title": "Happy Times",
+   "guess": "158",
+   "ok": true,
+   "info": {
+    "votes": 31,
+    "margin": 3.1
+   }
+  },
+  {
+   "id": "369",
+   "title": "Need for speed",
+   "guess": "369",
+   "ok": true,
+   "info": {
+    "votes": 89,
+    "margin": 7.416666666666667
+   }
+  },
+  {
+   "id": "502",
+   "title": "Winter Wind",
+   "guess": "281",
+   "ok": false,
+   "info": {
+    "votes": 10,
+    "margin": 1.0
+   }
+  },
+  {
+   "id": "464",
+   "title": "Sci-Fi Score",
+   "guess": "599",
+   "ok": false,
+   "info": {
+    "votes": 11,
+    "margin": 1.0
+   }
+  },
+  {
+   "id": "1141",
+   "title": "Funky Triplets",
+   "guess": "1141",
+   "ok": true,
+   "info": {
+    "votes": 214,
+    "margin": 21.4
+   }
+  },
+  {
+   "id": "1028",
+   "title": "Fifth of February",
+   "guess": "1028",
+   "ok": true,
+   "info": {
+    "votes": 35,
+    "margin": 3.1818181818181817
+   }
+  },
+  {
+   "id": "577",
+   "title": "Cristales",
+   "guess": "577",
+   "ok": true,
+   "info": {
+    "votes": 13,
+    "margin": 1.3
+   }
+  },
+  {
+   "id": "817",
+   "title": "The Duel",
+   "guess": "817",
+   "ok": true,
+   "info": {
+    "votes": 36,
+    "margin": 4.0
+   }
+  },
+  {
+   "id": "1147",
+   "title": "Midnight Funk",
+   "guess": "1147",
+   "ok": true,
+   "info": {
+    "votes": 216,
+    "margin": 21.6
+   }
+  },
+  {
+   "id": "262",
+   "title": "Praise the Lord",
+   "guess": "262",
+   "ok": true,
+   "info": {
+    "votes": 84,
+    "margin": 6.0
+   }
+  },
+  {
+   "id": "24",
+   "title": "Smooth Like Jazz",
+   "guess": "24",
+   "ok": true,
+   "info": {
+    "votes": 20,
+    "margin": 1.25
+   }
+  },
+  {
+   "id": "102",
+   "title": "Stylz",
+   "guess": "78",
+   "ok": false,
+   "info": {
+    "votes": 15,
+    "margin": 1.0
+   }
+  },
+  {
+   "id": "1077",
+   "title": "Sounds Good",
+   "guess": "1077",
+   "ok": true,
+   "info": {
+    "votes": 63,
+    "margin": 6.3
+   }
+  },
+  {
+   "id": "805",
+   "title": "I Will Marry That Cowgirl",
+   "guess": "805",
+   "ok": true,
+   "info": {
+    "votes": 22,
+    "margin": 2.2
+   }
+  },
+  {
+   "id": "182",
+   "title": "Love Serenade",
+   "guess": "182",
+   "ok": true,
+   "info": {
+    "votes": 198,
+    "margin": 19.8
+   }
+  }
+ ]
+}
