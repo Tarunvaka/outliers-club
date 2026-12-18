@@ -1,0 +1,8 @@
+torch>=2.2
+torchvision
+opencv-python>=4.8
+onnx
+onnx2torch
+onnxruntime
+facenet-pytorch
+numpy

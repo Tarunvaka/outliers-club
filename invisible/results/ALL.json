@@ -1,0 +1,203 @@
+{
+ "baseline": {
+  "haar": 30,
+  "mtcnn": 30,
+  "yunet": 30,
+  "scrfd": 30
+ },
+ "try1": {
+  "sunglasses": {
+   "haar": 30,
+   "mtcnn": 30,
+   "yunet": 30,
+   "scrfd": 30
+  },
+  "cap": {
+   "haar": 13,
+   "mtcnn": 29,
+   "yunet": 30,
+   "scrfd": 30
+  },
+  "mask": {
+   "haar": 1,
+   "mtcnn": 28,
+   "yunet": 10,
+   "scrfd": 30
+  },
+  "all3": {
+   "haar": 0,
+   "mtcnn": 0,
+   "yunet": 0,
+   "scrfd": 0
+  }
+ },
+ "try2_dazzle": {
+  "haar": 0,
+  "mtcnn": 7,
+  "yunet": 21,
+  "scrfd": 30
+ },
+ "control_random_frames": {
+  "haar": {
+   "all30": 27,
+   "train_1_20": 18,
+   "heldout_21_30": 9,
+   "hero": true
+  },
+  "mtcnn": {
+   "all30": 30,
+   "train_1_20": 20,
+   "heldout_21_30": 10,
+   "hero": true
+  },
+  "yunet": {
+   "all30": 30,
+   "train_1_20": 20,
+   "heldout_21_30": 10,
+   "hero": true
+  },
+  "scrfd": {
+   "all30": 30,
+   "train_1_20": 20,
+   "heldout_21_30": 10,
+   "hero": true
+  }
+ },
+ "try3_vs_yunet": {
+  "haar": {
+   "all30": 23,
+   "train_1_20": 15,
+   "heldout_21_30": 8,
+   "hero": true
+  },
+  "mtcnn": {
+   "all30": 30,
+   "train_1_20": 20,
+   "heldout_21_30": 10,
+   "hero": true
+  },
+  "yunet": {
+   "all30": 0,
+   "train_1_20": 0,
+   "heldout_21_30": 0,
+   "hero": false
+  },
+  "scrfd": {
+   "all30": 30,
+   "train_1_20": 20,
+   "heldout_21_30": 10,
+   "hero": true
+  }
+ },
+ "try4_vs_yunet_and_scrfd": {
+  "haar": {
+   "all30": 22,
+   "train_1_20": 14,
+   "heldout_21_30": 8,
+   "hero": true
+  },
+  "mtcnn": {
+   "all30": 30,
+   "train_1_20": 20,
+   "heldout_21_30": 10,
+   "hero": true
+  },
+  "yunet": {
+   "all30": 0,
+   "train_1_20": 0,
+   "heldout_21_30": 0,
+   "hero": false
+  },
+  "scrfd": {
+   "all30": 0,
+   "train_1_20": 0,
+   "heldout_21_30": 0,
+   "hero": false
+  }
+ },
+ "stress_try3": {
+  "as_is": {
+   "yunet": 0,
+   "yunet_strict": 1,
+   "scrfd": 30,
+   "haar": 23,
+   "mtcnn": 30
+  },
+  "smaller": {
+   "yunet": 2,
+   "yunet_strict": 29,
+   "scrfd": 30,
+   "haar": 24,
+   "mtcnn": 30
+  },
+  "rotated": {
+   "yunet": 0,
+   "yunet_strict": 5,
+   "scrfd": 30,
+   "haar": 20,
+   "mtcnn": 30
+  },
+  "jpeg": {
+   "yunet": 0,
+   "yunet_strict": 6,
+   "scrfd": 30,
+   "haar": 22,
+   "mtcnn": 30
+  },
+  "blur": {
+   "yunet": 0,
+   "yunet_strict": 14,
+   "scrfd": 30,
+   "haar": 24,
+   "mtcnn": 30
+  }
+ },
+ "stress_try4": {
+  "as_is": {
+   "yunet": 0,
+   "yunet_strict": 2,
+   "scrfd": 0,
+   "haar": 22,
+   "mtcnn": 30
+  },
+  "smaller": {
+   "yunet": 6,
+   "yunet_strict": 28,
+   "scrfd": 30,
+   "haar": 25,
+   "mtcnn": 30
+  },
+  "rotated": {
+   "yunet": 0,
+   "yunet_strict": 6,
+   "scrfd": 0,
+   "haar": 20,
+   "mtcnn": 29
+  },
+  "jpeg": {
+   "yunet": 0,
+   "yunet_strict": 6,
+   "scrfd": 22,
+   "haar": 21,
+   "mtcnn": 30
+  },
+  "blur": {
+   "yunet": 0,
+   "yunet_strict": 16,
+   "scrfd": 30,
+   "haar": 21,
+   "mtcnn": 30
+  }
+ },
+ "notes": {
+  "yunet_cutoff": 0.9,
+  "yunet_strict_cutoff": 0.5,
+  "scrfd_cutoff": 0.5,
+  "mtcnn_cutoff": 0.9,
+  "train": "faces 01-20 + hero",
+  "heldout": "faces 21-30",
+  "try3_steps": 1500,
+  "try4_steps": 2500,
+  "faces": "30 AI-generated (Figma AI), none real"
+ }
+}

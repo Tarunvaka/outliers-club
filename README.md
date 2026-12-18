@@ -6,5 +6,6 @@ Every video gets its own folder. Everything here is the real code that made the 
 | Video | Folder |
 |---|---|
 | I built Shazam in under 200 lines | [`shazam/`](shazam/) |
+| I made my face invisible to AI | [`invisible/`](invisible/) |
 
 MIT licensed. Use it, break it, make it better.

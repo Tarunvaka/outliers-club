@@ -1,0 +1,232 @@
+{
+ "args": {
+  "steps": 1500,
+  "region": "glasses",
+  "tag": "v1",
+  "tv": 2.5,
+  "batch": 8
+ },
+ "train": [
+  "face01.png",
+  "face02.png",
+  "face03.png",
+  "face04.png",
+  "face05.png",
+  "face06.png",
+  "face07.png",
+  "face08.png",
+  "face09.png",
+  "face10.png",
+  "face11.png",
+  "face12.png",
+  "face13.png",
+  "face14.png",
+  "face15.png",
+  "face16.png",
+  "face17.png",
+  "face18.png",
+  "face19.png",
+  "face20.png",
+  "hero.png"
+ ],
+ "test": [
+  "face21.png",
+  "face22.png",
+  "face23.png",
+  "face24.png",
+  "face25.png",
+  "face26.png",
+  "face27.png",
+  "face28.png",
+  "face29.png",
+  "face30.png"
+ ],
+ "log": [
+  {
+   "step": 0,
+   "mean_top_score": 0.9343288540840149,
+   "still_found_train": 1,
+   "t": 0.4
+  },
+  {
+   "step": 50,
+   "mean_top_score": 0.7476966381072998,
+   "still_found_train": 0,
+   "t": 5.9
+  },
+  {
+   "step": 100,
+   "mean_top_score": 0.6726457476615906,
+   "still_found_train": 0,
+   "t": 11.5
+  },
+  {
+   "step": 150,
+   "mean_top_score": 0.6796230673789978,
+   "still_found_train": 0,
+   "t": 17.0
+  },
+  {
+   "step": 200,
+   "mean_top_score": 0.677455484867096,
+   "still_found_train": 0,
+   "t": 22.4
+  },
+  {
+   "step": 250,
+   "mean_top_score": 0.6668154001235962,
+   "still_found_train": 0,
+   "t": 27.9
+  },
+  {
+   "step": 300,
+   "mean_top_score": 0.5045488476753235,
+   "still_found_train": 0,
+   "t": 33.4
+  },
+  {
+   "step": 350,
+   "mean_top_score": 0.617501974105835,
+   "still_found_train": 0,
+   "t": 38.9
+  },
+  {
+   "step": 400,
+   "mean_top_score": 0.47531548142433167,
+   "still_found_train": 0,
+   "t": 44.4
+  },
+  {
+   "step": 450,
+   "mean_top_score": 0.6736971139907837,
+   "still_found_train": 0,
+   "t": 49.9
+  },
+  {
+   "step": 500,
+   "mean_top_score": 0.4672067165374756,
+   "still_found_train": 0,
+   "t": 55.4
+  },
+  {
+   "step": 550,
+   "mean_top_score": 0.4657600522041321,
+   "still_found_train": 0,
+   "t": 60.9
+  },
+  {
+   "step": 600,
+   "mean_top_score": 0.4267556369304657,
+   "still_found_train": 0,
+   "t": 66.4
+  },
+  {
+   "step": 650,
+   "mean_top_score": 0.36161550879478455,
+   "still_found_train": 0,
+   "t": 71.9
+  },
+  {
+   "step": 700,
+   "mean_top_score": 0.4227326810359955,
+   "still_found_train": 0,
+   "t": 77.4
+  },
+  {
+   "step": 750,
+   "mean_top_score": 0.41199740767478943,
+   "still_found_train": 0,
+   "t": 82.9
+  },
+  {
+   "step": 800,
+   "mean_top_score": 0.42924758791923523,
+   "still_found_train": 0,
+   "t": 88.4
+  },
+  {
+   "step": 850,
+   "mean_top_score": 0.45886340737342834,
+   "still_found_train": 0,
+   "t": 94.0
+  },
+  {
+   "step": 900,
+   "mean_top_score": 0.46376463770866394,
+   "still_found_train": 0,
+   "t": 99.7
+  },
+  {
+   "step": 950,
+   "mean_top_score": 0.29989486932754517,
+   "still_found_train": 0,
+   "t": 105.3
+  },
+  {
+   "step": 1000,
+   "mean_top_score": 0.41463175415992737,
+   "still_found_train": 0,
+   "t": 110.9
+  },
+  {
+   "step": 1050,
+   "mean_top_score": 0.45403480529785156,
+   "still_found_train": 0,
+   "t": 116.6
+  },
+  {
+   "step": 1100,
+   "mean_top_score": 0.3521852195262909,
+   "still_found_train": 0,
+   "t": 122.2
+  },
+  {
+   "step": 1150,
+   "mean_top_score": 0.36959150433540344,
+   "still_found_train": 0,
+   "t": 127.9
+  },
+  {
+   "step": 1200,
+   "mean_top_score": 0.4236091673374176,
+   "still_found_train": 0,
+   "t": 133.6
+  },
+  {
+   "step": 1250,
+   "mean_top_score": 0.2675877511501312,
+   "still_found_train": 0,
+   "t": 139.2
+  },
+  {
+   "step": 1300,
+   "mean_top_score": 0.35282179713249207,
+   "still_found_train": 0,
+   "t": 144.8
+  },
+  {
+   "step": 1350,
+   "mean_top_score": 0.2903358042240143,
+   "still_found_train": 0,
+   "t": 150.4
+  },
+  {
+   "step": 1400,
+   "mean_top_score": 0.3400070369243622,
+   "still_found_train": 0,
+   "t": 156.0
+  },
+  {
+   "step": 1450,
+   "mean_top_score": 0.30309197306632996,
+   "still_found_train": 0,
+   "t": 161.5
+  },
+  {
+   "step": 1500,
+   "mean_top_score": 0.43171125650405884,
+   "still_found_train": 0,
+   "t": 167.1
+  }
+ ]
+}

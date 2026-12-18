@@ -1,0 +1,37 @@
+{
+ "as_is": {
+  "yunet": 0,
+  "yunet_strict": 2,
+  "scrfd": 0,
+  "haar": 22,
+  "mtcnn": 30
+ },
+ "smaller": {
+  "yunet": 6,
+  "yunet_strict": 28,
+  "scrfd": 30,
+  "haar": 25,
+  "mtcnn": 30
+ },
+ "rotated": {
+  "yunet": 0,
+  "yunet_strict": 6,
+  "scrfd": 0,
+  "haar": 20,
+  "mtcnn": 29
+ },
+ "jpeg": {
+  "yunet": 0,
+  "yunet_strict": 6,
+  "scrfd": 22,
+  "haar": 21,
+  "mtcnn": 30
+ },
+ "blur": {
+  "yunet": 0,
+  "yunet_strict": 16,
+  "scrfd": 30,
+  "haar": 21,
+  "mtcnn": 30
+ }
+}
